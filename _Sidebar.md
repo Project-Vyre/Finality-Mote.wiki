@@ -4,7 +4,7 @@
 # Changelogs
 <details>
 
-<summary>Iteration 0.1</summary>
+<summary> ## Iteration 0.1 </summary>
 
 * Placeholder for 0.1.5
 * Placeholder for 0.1.4
