@@ -1,6 +1,7 @@
 # [Home](https://github.com/Project-Vyre/finality-mote/wiki)
 * Known Issues
 
+# Changelogs
 <details>
 
 <summary>Iteration 0.1</summary>
